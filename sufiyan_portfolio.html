@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Sufiyan Zafar Khan — Data Science, Python, and Data Analytics.">
+  <title>Sufiyan Zafar Khan | Data Science Portfolio</title>
+  <style>
+    :root{--bg:#0b1020;--panel:#121a2e;--text:#edf2ff;--muted:#aab6d3;--accent:#69d2ff;--accent2:#9b8cff}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}
+    body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;background:radial-gradient(circle at 85% 5%,#202650 0,transparent 28%),var(--bg);color:var(--text);line-height:1.65}
+    a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+    .wrap{width:min(1050px,92%);margin:auto}
+    header{padding:22px 0;border-bottom:1px solid #26304a}
+    nav{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}
+    .brand{font-weight:800;letter-spacing:.3px}.links{display:flex;gap:18px;flex-wrap:wrap;font-size:.95rem}
+    .hero{padding:86px 0 70px;display:grid;grid-template-columns:1.5fr .8fr;gap:35px;align-items:center}
+    .eyebrow{color:var(--accent);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:.78rem}
+    h1{font-size:clamp(2.5rem,6vw,4.5rem);line-height:1.08;margin:14px 0}
+    .lead{font-size:1.15rem;color:var(--muted);max-width:650px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+    .btn{display:inline-block;padding:11px 18px;border-radius:10px;background:linear-gradient(100deg,var(--accent2),#477fe8);color:white;font-weight:700}
+    .btn.alt{background:transparent;border:1px solid #536080}
+    .profile-card,.card{background:linear-gradient(145deg,#17213a,#10182b);border:1px solid #293653;border-radius:18px;padding:25px}
+    .initials{width:110px;height:110px;border-radius:28px;display:grid;place-items:center;margin:0 auto 16px;background:linear-gradient(135deg,var(--accent2),var(--accent));font-size:2.3rem;font-weight:900;color:#081020}
+    .profile-card{text-align:center}.profile-card p{color:var(--muted);margin:6px 0}
+    section{padding:48px 0}.section-title{font-size:1.9rem;margin:0 0 20px}
+    .about{color:var(--muted);max-width:850px}
+    .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+    .card h3{margin:0 0 8px}.card p{color:var(--muted);margin:0 0 12px}
+    .tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+    .tag{font-size:.82rem;color:#dce8ff;background:#202c49;border:1px solid #344466;border-radius:99px;padding:5px 10px}
+    .skill-list{display:flex;gap:10px;flex-wrap:wrap}
+    .contact{display:flex;gap:18px;flex-wrap:wrap;color:var(--muted)}
+    footer{border-top:1px solid #26304a;padding:24px 0;color:var(--muted);font-size:.9rem}
+    @media(max-width:720px){.hero{grid-template-columns:1fr;padding:60px 0 35px}.profile-card{max-width:340px}.grid{grid-template-columns:1fr}.links{gap:12px}}
+  </style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <div class="brand">SUFIYAN ZAFAR KHAN</div>
+  <div class="links"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#education">Education</a><a href="#contact">Contact</a></div>
+</nav></div></header>
+<main class="wrap">
+  <div class="hero">
+    <div>
+      <div class="eyebrow">Data Science • Python • Analytics</div>
+      <h1>Turning data into<br>useful insights.</h1>
+      <p class="lead">I am Sufiyan Zafar Khan, a motivated student interested in Data Science, Python programming, and Data Analytics. I enjoy learning new technologies and building practical projects that solve real-world problems.</p>
+      <div class="actions">
+        <a class="btn" href="#projects">Explore my projects</a>
+        <a class="btn alt" href="https://github.com/sufiyanzafarkhan001" target="_blank" rel="noopener">GitHub Profile</a>
+      </div>
+    </div>
+    <aside class="profile-card">
+      <div class="initials">SZK</div>
+      <h2 style="margin:0">Sufiyan Zafar Khan</h2>
+      <p>Aspiring Data Science & Analytics Professional</p>
+      <p><a href="https://www.linkedin.com/in/sufiyan-zafar-khan001/" target="_blank" rel="noopener">LinkedIn</a> · <a href="https://github.com/sufiyanzafarkhan001" target="_blank" rel="noopener">GitHub</a></p>
+    </aside>
+  </div>
+
+  <section id="about">
+    <h2 class="section-title">About Me</h2>
+    <p class="about">I am continuously developing my technical and analytical skills through coursework, self-learning, and hands-on projects. My interests include data cleaning, exploratory data analysis, visualization, and using Python-based tools to understand datasets and communicate findings.</p>
+  </section>
+
+  <section id="skills">
+    <h2 class="section-title">Skills</h2>
+    <div class="skill-list">
+      <span class="tag">Python Programming</span><span class="tag">Data Analysis</span>
+      <span class="tag">SQL</span><span class="tag">Power BI</span>
+      <span class="tag">Pandas</span><span class="tag">NumPy</span>
+      <span class="tag">Data Visualization</span><span class="tag">Microsoft Excel</span>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2 class="section-title">Featured Projects</h2>
+    <div class="grid">
+      <article class="card">
+        <h3>Amazon Customer Sentiment Analysis</h3>
+        <p>Analyzed customer review data to explore sentiment patterns and derive useful insights. The project focuses on data preparation, analysis, and communicating findings through visualizations.</p>
+        <div class="tags"><span class="tag">Python</span><span class="tag">Data Analysis</span><span class="tag">Sentiment Analysis</span></div>
+        <p style="margin-top:16px"><a href="https://github.com/sufiyanzafarkhan001/Amazon-Customer-Sentiment-Analysis" target="_blank" rel="noopener">View project on GitHub →</a></p>
+      </article>
+      <article class="card">
+        <h3>HR Analytics Dashboard</h3>
+        <p>Developed an HR analytics dashboard project to organize workforce-related data and present key metrics in an easy-to-understand visual format.</p>
+        <div class="tags"><span class="tag">Power BI</span><span class="tag">Data Visualization</span><span class="tag">Analytics</span></div>
+        <p style="margin-top:16px"><a href="https://github.com/sufiyanzafarkhan001" target="_blank" rel="noopener">View GitHub profile →</a></p>
+      </article>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2 class="section-title">Education</h2>
+    <div class="card">
+      <h3>Undergraduate Student</h3>
+      <p>BTech in Computer Science and Engineering (3rd year), Ganga Institute of Technology and Management, Jhajjar,graduation year: 2028 .</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2 class="section-title">Connect With Me</h2>
+    <div class="contact">
+      <span>LinkedIn: <a href="https://www.linkedin.com/in/sufiyan-zafar-khan001/" target="_blank" rel="noopener">sufiyan-zafar-khan001</a></span>
+      <span>GitHub: <a href="https://github.com/sufiyanzafarkhan001" target="_blank" rel="noopener">sufiyanzafarkhan001</a></span>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap">© 2026 Sufiyan Zafar Khan. Built with HTML and CSS.</div></footer>
+</body>
+</html>
